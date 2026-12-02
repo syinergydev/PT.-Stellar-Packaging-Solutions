@@ -1,0 +1,8 @@
+{
+  "site_url": "https://www.stellarpackagingsolutions.com",
+  "environment": "production",
+  "sps_mode": "neutral",
+  "year": 2026,
+  "asset_version": "1",
+  "form": { "endpoint": "/api/quote", "max_file_mb": 10 }
+}
